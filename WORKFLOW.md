@@ -15,9 +15,6 @@ workspace:
 hooks: {}
 
 channels:
-  - kind: dispatch
-    target: "localhost:8087"
-    events: [task.completed, task.failed]
   - kind: prism
     target: "localhost:3108"
     events: [task.completed, task.failed]
